@@ -1,0 +1,4 @@
+Website,Domain,Type,SSL Labs grade,TLS versions noted,Certificate validity,SecurityHeaders grade,Important headers present,Scan date,Screenshot filename,Notes
+SBI,sbi.co.in,Banking,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,TO BE FILLED,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,YYYY-MM-DD,evidence/sbi_co_in_results.png,Enter actual scanner observations; do not guess.
+Amazon India,www.amazon.in,Shopping,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,TO BE FILLED,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,YYYY-MM-DD,evidence/www_amazon_in_results.png,Enter actual scanner observations; do not guess.
+Dravidian University,dravidianuniversity.ac.in,College,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,TO BE FILLED,TO BE FILLED FROM LIVE SCAN,TO BE FILLED,YYYY-MM-DD,evidence/dravidianuniversity_ac_in_results.png,Enter actual scanner observations; do not guess.
